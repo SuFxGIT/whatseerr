@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> ### Whatseerr is no longer managed or updated
+>
+> There is a better way to do this now: **[Whatseerr 2.0](https://github.com/SuFxGIT/whatseerr-2.0)** — it runs as a plugin inside [OpenWA](https://github.com/rmyndharis/OpenWA), so you no longer need WAHA plus a separate bot container. Set it up from OpenWA's own plugin page and configure it in the browser.
+>
+> ➡️ **Go to Whatseerr 2.0: https://github.com/SuFxGIT/whatseerr-2.0**
+>
+> This repository stays online for reference only. It receives no further updates, fixes or support.
+
 <div align="center">
   <img src="logo.png" alt="Whatseerr Logo" width="200"/>
 
@@ -5,7 +14,7 @@
 
   WhatsApp bot for Seerr that allows users to search and request media via WhatsApp messages.
 
-  [![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/sufx)
+  <a href="https://buymeacoffee.com/sufx"><img src="assets/bmc.png" alt="Buy Me A Coffee" width="180"/></a>
 </div>
 
 ## Features
