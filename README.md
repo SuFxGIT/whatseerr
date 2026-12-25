@@ -3,6 +3,10 @@
 >
 > There is a better way to do this now: **[Whatseerr 2.0](https://github.com/SuFxGIT/whatseerr-2.0)** — it runs as a plugin inside [OpenWA](https://github.com/rmyndharis/OpenWA), so you no longer need WAHA plus a separate bot container. Set it up from OpenWA's own plugin page and configure it in the browser.
 >
+> One difference worth knowing before you move: **Whatseerr 2.0 sends notifications only.** It does
+> not take requests over WhatsApp the way this bot does — requests are made in Seerr itself. It is
+> MIT, so you are free to fork it and add a request system, at your own risk.
+>
 > ➡️ **Go to Whatseerr 2.0: https://github.com/SuFxGIT/whatseerr-2.0**
 >
 > This repository stays online for reference only. It receives no further updates, fixes or support.
